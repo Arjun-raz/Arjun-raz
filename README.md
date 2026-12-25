@@ -55,7 +55,7 @@
   </a>
 </p>
 
-
+<br>
 <!-- Pac-Man Contribution Graph -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arjun-raz/Arjun-raz/output/pacman-contribution-graph-dark.svg">
