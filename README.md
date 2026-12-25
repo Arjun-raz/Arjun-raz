@@ -47,6 +47,15 @@
   
 </p>
 
+### 🏆 Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/5541ed39-522c-4742-935c-c86a995d07ee" target="_blank">
+    <img src="https://images.credly.com/size/220x220/images/15fa08e6-ca73-4fa3-94ed-c36f7f157313/blob" width="120" height="120" alt="AWS Certification Badge" />
+  </a>
+</p>
+
+
 <!-- Pac-Man Contribution Graph -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arjun-raz/Arjun-raz/output/pacman-contribution-graph-dark.svg">
