@@ -16,7 +16,7 @@
 
 ### 📁 Portfolio
 
-- [My Portfolio](https://arjun-raj-portfolio-fwpmiiyo4-arjun-a2a6.vercel.app/)
+- [My Portfolio](https://digital-portfolio-98lrydi7w-arjun-a2a6.vercel.app/)
 
 
 ### ⚙️ Tech Stack
