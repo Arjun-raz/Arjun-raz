@@ -12,6 +12,9 @@
   <a href="https://www.linkedin.com/in/arjun-raj-codes">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://vercel.com/arjun-a2a6" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  </a>
 </p>
 
 ### 📁 Portfolio
