@@ -56,6 +56,9 @@
   <a href="https://www.credly.com/badges/5541ed39-522c-4742-935c-c86a995d07ee" target="_blank">
     <img src="https://images.credly.com/size/220x220/images/15fa08e6-ca73-4fa3-94ed-c36f7f157313/blob" width="120" height="120" alt="AWS Certification Badge" />
   </a>
+  <a href="https://www.credly.com/badges/6d21149f-6000-4264-8bba-44dd6cf541c6" target="_blank">
+    <img src="https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" width="120" height="120" alt="Credly Badge" />
+  </a>
 </p>
 
 <br>
